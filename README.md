@@ -1,4 +1,4 @@
-# scopeblind.com
+# ScopeBlind
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,151 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-scopeblind.com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://scopeblind.com/
+ScopeBlind is a Sydney-founded software company (founder Tom Farley, CFA) building verification tools that run locally. Its Performance Pre-Check lets investment performance, reporting and compliance teams compare composite return exports against factsheets, annual reports and saved strategy pages in the browser, without uploading files. It also publishes protect-mcp, an MIT-licensed open-source gateway that puts Cedar policies between AI agents and their MCP tools and records signed, offline-verifiable decision receipts, plus a browser-based AI support bill check.
+
+**Areas:** Company · MCP · AI Agents · Security · Policy Enforcement · Cedar · Investment Performance · Compliance · Open Source
+
+## ScopeBlind on APIs.io
+
+Everything profiled for ScopeBlind is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scopeblind-com/](https://apis.io/providers/scopeblind-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [ScopeBlind Hosted MCP Connector](https://apis.io/apis/scopeblind-com/hosted-mcp-connector/) — ScopeBlind hosts the protect-mcp coordination connector for agent platforms that cannot run a local command; sign-in uses OAuth 2.1 with PKCE for public…
+- [ScopeBlind Probe API](https://apis.io/apis/scopeblind-com/scopeblind-com-probe-api/) — The Probe API from ScopeBlind, for probe.
+- [ScopeBlind Provision API](https://apis.io/apis/scopeblind-com/scopeblind-com-provision-api/) — The Provision API from ScopeBlind, for provision.
+- [ScopeBlind Sb API](https://apis.io/apis/scopeblind-com/scopeblind-com-sb-api/) — The Sb API from ScopeBlind, for sb.
+- [ScopeBlind V API](https://apis.io/apis/scopeblind-com/scopeblind-com-v-api/) — The V API from ScopeBlind, for v.
+- [ScopeBlind .well Known API](https://apis.io/apis/scopeblind-com/scopeblind-com-well-known-api/) — The .well Known API from ScopeBlind, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ScopeBlind Agentic Access](https://apis.io/agentic-access/scopeblind-com/scopeblind-com-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ScopeBlind Openapi Overlay](https://apis.io/overlays/scopeblind-com/scopeblind-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ScopeBlind API Rules](https://apis.io/rules/scopeblind-com/scopeblind-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ScopeBlind Authentication](https://apis.io/security/scopeblind-com/scopeblind-com-authentication/)
+- [ScopeBlind Domain Security](https://apis.io/security/scopeblind-com/scopeblind-com-domain-security/)
+- [ScopeBlind Vulnerability Disclosure](https://apis.io/security/scopeblind-com/scopeblind-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [ScopeBlind Scopes](https://apis.io/scopes/scopeblind-com/scopeblind-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ScopeBlind Plans Pricing](https://apis.io/plans/scopeblind-com/scopeblind-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ScopeBlind Rate Limits](https://apis.io/rate-limits/scopeblind-com/scopeblind-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://scopeblind.com/)
+- [Documentation](https://scopeblind.com/docs)
+- [Getting started](https://check.scopeblind.com/gips?sample=1)
+- [Support](https://scopeblind.com/help)
+- [Changelog](https://scopeblind.com/changelog)
+- [Blog](https://scopeblind.com/blog)
+- [Security](https://scopeblind.com/security)
+- [Terms of service](https://scopeblind.com/terms)
+- [Privacy policy](https://scopeblind.com/privacy)
+- [GitHub](https://github.com/ScopeBlind)
+- [Status](https://scopeblind.com/status)
+
+## API Evangelist rating
+
+**Kin Score 61.1** — strong · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 48.4 |
+| Contract governance | 65.5 |
+| Operational transparency | 68.6 |
+| Developer ergonomics | 69.1 |
+| Access clarity | 32.3 |
+
+**Agent readiness 44.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | documented (partial credit) |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scopeblind-com/](https://apis.io/providers/scopeblind-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ScopeBlind: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scopeblind-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
